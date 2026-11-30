@@ -6,15 +6,17 @@
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.6.8-Windows-x64-Rev2.zip`。
+1. 下载 `RestReminder-0.6.8-Windows-x64-Rev3.zip`。
 2. 完整解压，保留「透口气」文件夹和其中的 `runtime`。
 3. 打开「透口气」文件夹中的 `透口气.exe`，点击「开始提醒」。
 
 当前试用包尚未正式签名，Windows 可能显示未知发布者或拦截。请从本仓库下载并核对 SHA-256。
 
+打开应用后，右键点击任务栏里的「透口气」，可以选择「固定到任务栏」。
+
 ## Apple 芯片 Mac 预览版
 
-1. 下载 `RestReminder-0.6.8-macOS-arm64-Rev2.zip`，传到 Apple 芯片 Mac 并解压。
+1. 下载 `RestReminder-0.6.8-macOS-arm64-Rev3.zip`，传到 Apple 芯片 Mac 并解压。
 2. 打开「透口气」文件夹中的 `透口气.app`，点击「开始提醒」。
 3. 从顶部菜单栏进入快捷功能，或在应用菜单选择「设置」。
 
@@ -70,9 +72,9 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.6.8-Windows-x64-Rev2.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.6.8-Windows-x64-Rev3.zip' -Algorithm SHA256
 ```
 
-在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.6.8-macOS-arm64-Rev2.zip`。
+在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.6.8-macOS-arm64-Rev3.zip`。
 
 将输出的 Hash 与校验文件中的同名条目比较，确认文件内容一致。
