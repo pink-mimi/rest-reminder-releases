@@ -2,19 +2,19 @@
 
 给一忙起来就忘了起身的你，一个桌面休息提醒
 
-**v0.6.8 · Windows x64 修订版 · Apple 芯片 Mac 预览版**
+**v0.6.9 · Windows x64 单文件便携版 · Apple 芯片 Mac 预览版**
 
 ## 下载
 
-### [下载 Windows x64 便携修订版](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.6.8/RestReminder-0.6.8-Windows-x64-Rev3.zip)
+### [下载 Windows x64 便携版 · 13.00 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.6.9/RestReminder-0.6.9-Windows-x64.exe)
 
-适用于 64 位 Intel / AMD Windows 电脑。完整解压后，打开「透口气」文件夹中的 `透口气.exe`。试用包尚未正式签名，Windows 可能显示未知发布者提示。
+适用于 64 位 Intel / AMD Windows 电脑。下载后双击 EXE。试用包尚未正式签名，Windows 可能显示未知发布者提示。
 
-### [下载 Apple 芯片 Mac 修订预览包](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.6.8/RestReminder-0.6.8-macOS-arm64-Rev3.zip)
+### [下载 Apple 芯片 Mac 预览包 · 13.28 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.6.9/RestReminder-0.6.9-macOS-arm64.zip)
 
 适用于 Apple 芯片 Mac。解压后打开 `透口气.app`。预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截首次打开。
 
-[版本说明与附件](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.6.8) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
+[版本说明与已知问题](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.6.9) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
 
 ![透口气 v0.6.7 主界面和今日记录](assets/dashboard-v0.6.7.png)
 
@@ -44,9 +44,8 @@
 
 ## 开始使用
 
-1. 下载对应系统的 ZIP 并完整解压。
-2. 从「透口气」文件夹打开 Windows 的 `透口气.exe` 或 Mac 的 `透口气.app`。
-3. 点击「开始提醒」，开始第一轮工作计时。
+1. Windows 双击下载的 EXE。Mac 解压 ZIP 后打开 `透口气.app`。
+2. 点击「开始提醒」，开始第一轮工作计时。
 
 默认不会一打开就开始计时，可在「设置」的「启动」中开启「启动时自动开始」
 

@@ -1,14 +1,15 @@
 # 透口气下载与使用
 
-当前版本为 **v0.6.8**。两个系统的文件都在[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.6.8)。
+当前试用版为 **v0.6.9**。两个系统的文件都在[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.6.9)。
 
 ## Windows x64 便携版
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.6.8-Windows-x64-Rev3.zip`。
-2. 完整解压，保留「透口气」文件夹和其中的 `runtime`。
-3. 打开「透口气」文件夹中的 `透口气.exe`，点击「开始提醒」。
+1. 下载 `RestReminder-0.6.9-Windows-x64.exe`。
+2. 双击 EXE，点击「开始提醒」。
+
+首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入约 35.6 MB 的运行文件，同一构建后续启动会复用这份缓存。
 
 当前试用包尚未正式签名，Windows 可能显示未知发布者或拦截。请从本仓库下载并核对 SHA-256。
 
@@ -16,8 +17,8 @@
 
 ## Apple 芯片 Mac 预览版
 
-1. 下载 `RestReminder-0.6.8-macOS-arm64-Rev3.zip`，传到 Apple 芯片 Mac 并解压。
-2. 打开「透口气」文件夹中的 `透口气.app`，点击「开始提醒」。
+1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.6.9-macOS-arm64.zip`。
+2. 打开解压后的 `透口气.app`，点击「开始提醒」。
 3. 从顶部菜单栏进入快捷功能，或在应用菜单选择「设置」。
 
 预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截第一次打开。AppKit 上的设置和计时通过了自动化测试。锁屏唤醒、登录时打开和多显示器提醒仍需实际使用验证。
@@ -59,22 +60,22 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 
 ## 升级与卸载
 
-升级前先退出旧版，再解压并运行新版本。旧 Electron 版和原生版分别保存设置和工作记录，首次切换到原生版时请按需要调整设置。遇到异常可提交[问题反馈](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)。
+升级前先退出旧版，再按对应平台的步骤打开新版。旧 Electron 版和原生版分别保存设置和工作记录，首次切换到原生版时请按需要调整设置。遇到异常可提交[问题反馈](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)。
 
 当前没有应用内自动更新，可从[版本列表](https://github.com/pink-mimi/rest-reminder-releases/releases)查看新版
 
-停用便携版时，如果开启了「开机启动」，先在设置里关闭，再从托盘退出。便携版的程序文件位于解压目录。
+停用便携版时，如果开启了「开机启动」，先在设置里关闭，再从托盘退出。Windows 的下载文件和运行缓存分别位于保存 EXE 的目录与 `%LOCALAPPDATA%\RestReminder\runtime`。
 
 ## 校验文件
 
-各下载包的校验值位于 [SHA256SUMS.txt](SHA256SUMS.txt)。Windows 和 Mac 修订包的校验值也随 Release 附件提供。
+各下载包的校验值位于 [SHA256SUMS.txt](SHA256SUMS.txt)，也随 Release 附件提供。
 
 可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.6.8-Windows-x64-Rev3.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.6.9-Windows-x64.exe' -Algorithm SHA256
 ```
 
-在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.6.8-macOS-arm64-Rev3.zip`。
+在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.6.9-macOS-arm64.zip`。
 
 将输出的 Hash 与校验文件中的同名条目比较，确认文件内容一致。
