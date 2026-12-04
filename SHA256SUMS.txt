@@ -1,3 +1,5 @@
+72306c323b3563afae1417422c2ffdf568d88bd62d39c92020f3cec6b0693fec  RestReminder-0.7.0-Windows-x64.exe
+4a3688e4a10f9912751a7873f27831964e42c9ad487e3922e6b6d13c3879525d  RestReminder-0.7.0-macOS-arm64.zip
 02cf8ea51f6e3c661f61d67fa1f141857b8639a33f427ed65a8269b5e039e5a8  RestReminder-0.6.9-Windows-x64.exe
 5b5ca9e32d4e7ad5afa16cfc67b05b95f4e0fa9cfa1da4ddca5931e253e00607  RestReminder-0.6.9-macOS-arm64.zip
 b81246bf51e43e10bbe73b9150b93007de7f6cd267bb21686880b01cbebf1332  RestReminder-0.6.8-macOS-arm64-Rev3.zip
