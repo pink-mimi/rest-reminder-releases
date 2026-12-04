@@ -1,15 +1,15 @@
 # 透口气下载与使用
 
-当前试用版为 **v0.6.9**。两个系统的文件都在[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.6.9)。
+当前试用版为 **v0.7.0**。下载文件和更新说明见[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.0)。
 
 ## Windows x64 便携版
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.6.9-Windows-x64.exe`。
+1. 下载 `RestReminder-0.7.0-Windows-x64.exe`。
 2. 双击 EXE，点击「开始提醒」。
 
-首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入约 35.6 MB 的运行文件，同一构建后续启动会复用这份缓存。
+首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入运行文件。同一构建后续启动会复用这份缓存。
 
 当前试用包尚未正式签名，Windows 可能显示未知发布者或拦截。请从本仓库下载并核对 SHA-256。
 
@@ -17,7 +17,7 @@
 
 ## Apple 芯片 Mac 预览版
 
-1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.6.9-macOS-arm64.zip`。
+1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.0-macOS-arm64.zip`。
 2. 打开解压后的 `透口气.app`，点击「开始提醒」。
 3. 从顶部菜单栏进入快捷功能，或在应用菜单选择「设置」。
 
@@ -52,6 +52,12 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 
 在「计时」页查看今日累计，点击「记录」查看近 7 天的工作、休息和手动暂停时段。手动暂停单独标为「暂停」，不计入工作或休息时长
 
+## 桌面便签
+
+点击主窗口右上角的「桌面便签」。待办可勾选、用铅笔编辑，或拖动右侧手柄调整顺序。在「…」菜单里选择「批量删除」后，可在便签底部撤销删除。
+
+点击便签右上角的减号可收起为桌宠，点击桌宠可重新展开。待办保存在本机。
+
 ## 启动选项
 
 「开机启动」默认关闭，开启后登录电脑时在托盘运行
@@ -73,9 +79,9 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.6.9-Windows-x64.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.7.0-Windows-x64.exe' -Algorithm SHA256
 ```
 
-在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.6.9-macOS-arm64.zip`。
+在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.0-macOS-arm64.zip`。
 
 将输出的 Hash 与校验文件中的同名条目比较，确认文件内容一致。
