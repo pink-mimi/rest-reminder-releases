@@ -1,12 +1,12 @@
 # 透口气下载与使用
 
-当前试用版为 **v0.7.0**。下载文件和更新说明见[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.0)。
+当前试用版为 **v0.7.1**。下载文件和更新说明见[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1)。
 
 ## Windows x64 便携版
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.7.0-Windows-x64.exe`。
+1. 下载 `RestReminder-0.7.1-Windows-x64.exe`。
 2. 双击 EXE，点击「开始提醒」。
 
 首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入运行文件。同一构建后续启动会复用这份缓存。
@@ -17,7 +17,7 @@
 
 ## Apple 芯片 Mac 预览版
 
-1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.0-macOS-arm64.zip`。
+1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.1-macOS-arm64.zip`。
 2. 打开解压后的 `透口气.app`，点击「开始提醒」。
 3. 从顶部菜单栏进入快捷功能，或在应用菜单选择「设置」。
 
@@ -54,7 +54,9 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 
 ## 桌面便签
 
-点击主窗口右上角的「桌面便签」。待办可勾选、用铅笔编辑，或拖动右侧手柄调整顺序。在「…」菜单里选择「批量删除」后，可在便签底部撤销删除。
+点击主窗口右上角的「桌面便签」。待办可勾选、用铅笔编辑，或拖动右侧手柄调整顺序。在「…」菜单里选择「批量删除」，可逐项选择或「全选」。删除后可在便签底部撤销。
+
+添加或编辑待办时，点击「添加图片」，每条可附最多 3 张 PNG、JPEG、WebP 或 BMP 图片，每张不超过 8 MB。Windows 也支持在输入框按 Ctrl + V 粘贴截图。点击缩略图查看大图，多张图可用底部缩略图或左右方向键切换。滚轮缩放，Esc 关闭预览。
 
 点击便签右上角的减号可收起为桌宠，点击桌宠可重新展开。待办保存在本机。
 
@@ -79,9 +81,9 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.7.0-Windows-x64.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.7.1-Windows-x64.exe' -Algorithm SHA256
 ```
 
-在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.0-macOS-arm64.zip`。
+在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.1-macOS-arm64.zip`。
 
 将输出的 Hash 与校验文件中的同名条目比较，确认文件内容一致。

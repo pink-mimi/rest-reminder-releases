@@ -2,21 +2,21 @@
 
 给久坐办公的人做的桌面休息提醒。可以按自己的节奏工作和休息，查看本地工作记录，把这一轮要做的事留在悬浮便签上。
 
-**v0.7.0 · 桌面便签 · Windows x64 单文件便携版 · Apple 芯片 Mac 预览版**
+**v0.7.1 · 便签图片附件 · Windows x64 单文件便携版 · Apple 芯片 Mac 预览版**
 
 ## 下载
 
-### [下载 Windows x64 便携版 · 13.09 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.0/RestReminder-0.7.0-Windows-x64.exe)
+### [下载 Windows x64 便携版 · 9.50 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.1/RestReminder-0.7.1-Windows-x64.exe)
 
 适用于 64 位 Intel / AMD Windows 电脑。下载后双击 EXE。试用包尚未正式签名，Windows 可能显示未知发布者提示。
 
-### [下载 Apple 芯片 Mac 预览包 · 13.38 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.0/RestReminder-0.7.0-macOS-arm64.zip)
+### [下载 Apple 芯片 Mac 预览包 · 13.42 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.1/RestReminder-0.7.1-macOS-arm64.zip)
 
 适用于 Apple 芯片 Mac。解压后打开 `透口气.app`。预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截首次打开。
 
-[版本说明与已知问题](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.0) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
+[版本说明与已知问题](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
 
-![透口气 v0.7.0 的计时主界面，右上角是桌面便签入口](assets/dashboard-v0.7.0.png)
+![透口气 v0.7.1 的计时主界面，右上角是折角便签入口](assets/dashboard-v0.7.1.png)
 
 ## 它怎么提醒你
 
@@ -32,17 +32,19 @@
 
 ## 桌面便签
 
-点主窗口右上角的「桌面便签」。待办可以勾选、编辑、拖动排序和批量删除，删除后会短暂显示撤销入口，恢复时保留原顺序和勾选状态。较长的待办单行显示，悬停片刻可看全文。
+点主窗口右上角的「桌面便签」。待办可以勾选、编辑、拖动排序，也可以全选后批量删除。撤销删除会恢复原顺序、勾选状态和附件。较长的待办单行显示，悬停片刻可看全文。
+
+每条待办最多可附 3 张本地图片。点缩略图打开大图，可滚轮缩放、切换图片。Windows 还可以在添加或编辑待办时粘贴截图。
 
 收起便签后，桌宠会留在桌面。工作时它打字，休息时它喝水。点一下桌宠就能重新展开便签。
 
-<img src="assets/desktop-note-v0.7.0.png" alt="透口气 v0.7.0 的桌面便签，显示完成进度、编辑和拖动入口" width="366">
+<img src="assets/desktop-note-v0.7.1.png" alt="透口气 v0.7.1 的桌面便签，显示完成进度、编辑和拖动入口" width="366">
 
 ## 计时、记录和个性化
 
 - **按自己的节奏提醒**。可调整工作间隔、休息时长和忙时处理方式，未保存的规则会以草稿留在本机。
 - **随时暂停**。选择 30 分钟、1 小时、自定义时长或指定恢复时间，恢复后接着原倒计时走。
-- **查看工作记录**。可查看当天和近 7 天的工作与休息时段，暂停会单独标记。
+- **查看工作记录**。可查看当天和近 7 天的工作与休息时段，暂停会单独标记。切换日期时，记录列表会保持等高。
 - **切换主题和外观**。两套提醒主题共六个场景，支持明亮、暗黑、跟随系统和减少动态效果。
 - **设定启动方式**。开机启动和启动时自动计时可以分别设置。
 
@@ -57,7 +59,7 @@
 
 ## 技术栈
 
-界面使用 NSH 0.7.1 和 TypeScript / TSX，运行在 QuickJS 上。Windows 端使用 Win32 和 C# 系统助手，macOS 端使用 AppKit 和原生菜单栏。
+界面使用 TypeScript / TSX，运行在 QuickJS 上。Windows 端使用 NSH 0.8.1、Win32 和 C# 系统助手，macOS 端使用 NSH 0.7.1、AppKit 和原生菜单栏。
 
 ## 试用说明
 
