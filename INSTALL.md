@@ -1,12 +1,12 @@
 # 透口气下载与使用
 
-当前试用版为 **v0.7.1**。下载文件和更新说明见[版本页面](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1)。
+Windows 便携版为 **v0.7.2**，Apple 芯片 Mac 预览版为 **v0.7.1**。[Windows 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.2) · [Mac 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1)
 
 ## Windows x64 便携版
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.7.1-Windows-x64.exe`。
+1. 下载 `RestReminder-0.7.2-Windows-x64.exe`。
 2. 双击 EXE，点击「开始提醒」。
 
 首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入运行文件。同一构建后续启动会复用这份缓存。
@@ -81,7 +81,7 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.7.1-Windows-x64.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.7.2-Windows-x64.exe' -Algorithm SHA256
 ```
 
 在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.1-macOS-arm64.zip`。

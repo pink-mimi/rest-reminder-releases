@@ -2,19 +2,19 @@
 
 给久坐办公的人做的桌面休息提醒。可以按自己的节奏工作和休息，查看本地工作记录，把这一轮要做的事留在悬浮便签上。
 
-**v0.7.1 · 便签图片附件 · Windows x64 单文件便携版 · Apple 芯片 Mac 预览版**
+**Windows v0.7.2 · 全屏休息修复 · Apple 芯片 Mac v0.7.1 预览版**
 
 ## 下载
 
-### [下载 Windows x64 便携版 · 9.50 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.1/RestReminder-0.7.1-Windows-x64.exe)
+### [下载 Windows x64 便携版 v0.7.2 · 9.50 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.2/RestReminder-0.7.2-Windows-x64.exe)
 
 适用于 64 位 Intel / AMD Windows 电脑。下载后双击 EXE。试用包尚未正式签名，Windows 可能显示未知发布者提示。
 
-### [下载 Apple 芯片 Mac 预览包 · 13.42 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.1/RestReminder-0.7.1-macOS-arm64.zip)
+### [下载 Apple 芯片 Mac 预览包 v0.7.1 · 13.42 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.1/RestReminder-0.7.1-macOS-arm64.zip)
 
 适用于 Apple 芯片 Mac。解压后打开 `透口气.app`。预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截首次打开。
 
-[版本说明与已知问题](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
+[Windows 更新说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.2) · [Mac 版本说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
 
 ![透口气 v0.7.1 的计时主界面，右上角是折角便签入口](assets/dashboard-v0.7.1.png)
 
