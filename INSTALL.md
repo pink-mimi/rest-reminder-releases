@@ -1,12 +1,12 @@
 # 透口气下载与使用
 
-Windows 便携版为 **v0.7.2**，Apple 芯片 Mac 预览版为 **v0.7.1**。[Windows 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.2) · [Mac 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1)
+Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.3 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.3) 下载。
 
 ## Windows x64 便携版
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.7.2-Windows-x64.exe`。
+1. 下载 `RestReminder-0.7.3-Windows-x64.exe`。
 2. 双击 EXE，点击「开始提醒」。
 
 首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入运行文件。同一构建后续启动会复用这份缓存。
@@ -17,7 +17,7 @@ Windows 便携版为 **v0.7.2**，Apple 芯片 Mac 预览版为 **v0.7.1**。[Wi
 
 ## Apple 芯片 Mac 预览版
 
-1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.1-macOS-arm64.zip`。
+1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.3-macOS-arm64.zip`。
 2. 打开解压后的 `透口气.app`，点击「开始提醒」。
 3. 从顶部菜单栏进入快捷功能，或在应用菜单选择「设置」。
 
@@ -50,7 +50,7 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 
 ## 工作记录
 
-在「计时」页查看今日累计，点击「记录」查看近 7 天的工作、休息和手动暂停时段。手动暂停单独标为「暂停」，不计入工作或休息时长
+在「计时」页查看今日累计，点击「记录 → 工作记录」查看近 7 天的工作、休息和手动暂停时段。手动暂停单独标为「暂停」，不计入工作或休息时长。
 
 ## 桌面便签
 
@@ -59,6 +59,17 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 添加或编辑待办时，点击「添加图片」，每条可附最多 3 张 PNG、JPEG、WebP 或 BMP 图片，每张不超过 8 MB。Windows 也支持在输入框按 Ctrl + V 粘贴截图。点击缩略图查看大图，多张图可用底部缩略图或左右方向键切换。滚轮缩放，Esc 关闭预览。
 
 点击便签右上角的减号可收起为桌宠，点击桌宠可重新展开。待办保存在本机。
+
+## 找回删除的待办
+
+刚删除时，点便签底部的「撤销」可恢复原顺序。撤销入口保留 8 秒。
+
+1. 在主窗口打开「记录 → 便签历史」，或在便签右上角点「… → 便签历史」。
+2. 按删除日期浏览，或搜索待办文字。选中一条即可查看全文、完成状态、附件和剩余保留天数。
+3. 点「恢复」把待办加到便签末尾。已完成的仍勾选，未完成的保持未勾选，图片一同恢复。
+4. 要处理多条，点「批量管理」，逐项勾选或点「全选」，再点「恢复所选」。搜索后的全选只包含当前匹配的记录。
+
+删除记录保留 30 天。确认「永久删除」后无法恢复。升级前已被旧版清理的待办无法补回。建议升级后继续使用新版，旧版无法识别便签历史，可能清理其中的附件。
 
 ## 启动选项
 
@@ -81,9 +92,9 @@ Windows 锁屏或睡眠时暂停提醒。恢复后工作计时开始新一轮，
 可在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.7.2-Windows-x64.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.7.3-Windows-x64.exe' -Algorithm SHA256
 ```
 
-在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.1-macOS-arm64.zip`。
+在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.3-macOS-arm64.zip`。
 
 将输出的 Hash 与校验文件中的同名条目比较，确认文件内容一致。

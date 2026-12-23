@@ -2,25 +2,42 @@
 
 给久坐办公的人做的桌面休息提醒。可以按自己的节奏工作和休息，查看本地工作记录，把这一轮要做的事留在悬浮便签上。
 
-**Windows v0.7.2 · 全屏休息修复 · Apple 芯片 Mac v0.7.1 预览版**
+**v0.7.3 · 便签历史**　误删的待办，30 天内还能找回来。文字、勾选状态和图片一起恢复。
 
 ## 下载
 
-### [下载 Windows x64 便携版 v0.7.2 · 9.50 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.2/RestReminder-0.7.2-Windows-x64.exe)
+### [下载 Windows x64 便携版 v0.7.3 · 9.58 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.3/RestReminder-0.7.3-Windows-x64.exe)
 
 适用于 64 位 Intel / AMD Windows 电脑。下载后双击 EXE。试用包尚未正式签名，Windows 可能显示未知发布者提示。
 
-### [下载 Apple 芯片 Mac 预览包 v0.7.1 · 13.42 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.1/RestReminder-0.7.1-macOS-arm64.zip)
+### [下载 Apple 芯片 Mac 预览包 v0.7.3 · 13.50 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.3/RestReminder-0.7.3-macOS-arm64.zip)
 
 适用于 Apple 芯片 Mac。解压后打开 `透口气.app`。预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截首次打开。
 
-[Windows 更新说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.2) · [Mac 版本说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.1) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
+[v0.7.3 更新说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.3) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
 
-![透口气 v0.7.1 的计时主界面，右上角是折角便签入口](assets/dashboard-v0.7.1.png)
+## 找回删掉的待办
+
+打开「记录 → 便签历史」，也可以从桌面便签右上角的「…」进入。按日期翻看最近删除的内容，或输入几个关键词查找待办。点开一条，就能看全文、图片和剩余保留时间。
+
+![便签历史按日期分组，右侧显示全文、删除时间和恢复入口](assets/note-history-v0.7.3.png)
+
+刚删完，8 秒内点「撤销」可放回原位。过了这几秒，仍可在 30 天内从历史恢复到便签末尾。已完成的保持勾选，未完成的继续留空。新版只能找回升级后删除的待办。
+
+<details>
+<summary>一次恢复多条待办</summary>
+
+点「批量管理」后逐项勾选，或搜索后点「全选」，再点「恢复所选」。全选只作用于当前搜索结果。
+
+![便签历史批量管理，底部可以恢复所选待办或永久删除](assets/note-history-batch-v0.7.3.png)
+
+</details>
 
 ## 它怎么提醒你
 
-默认工作 **45 分钟**、休息 **5 分钟**，两个时间都能调整
+默认工作 **45 分钟**、休息 **5 分钟**，两个时间都能调整。
+
+![透口气的计时主界面，右上角是折角便签入口](assets/dashboard-v0.7.1.png)
 
 到点后，屏幕一角出现一张静音卡片，键盘输入继续留在正在工作的窗口。你可以开始休息、5 分钟后再提醒，或者跳过本次
 
