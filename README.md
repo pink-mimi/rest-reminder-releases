@@ -2,21 +2,21 @@
 
 给久坐办公的人做的桌面休息提醒。工作时，选一条便签待办放到倒计时旁边。到点了，桌角的小伙伴会提醒你伸个懒腰、喝口水，或看看窗外。
 
-**v0.7.4 · 桌宠伙伴与专注计时**　新增四款桌宠、工作时段、临时提醒、共享保护、桌面贴图和工作周报。
+**v0.7.5 · 悬停查看，单击打开**　把鼠标停在 Windows 托盘或 Mac 菜单栏的「透口气」图标上，就能查看倒计时。单击图标直接打开主窗口。
 
 ## 下载
 
-### [下载 Windows x64 便携版 v0.7.4 · 9.70 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.4/RestReminder-0.7.4-Windows-x64.exe)
+### [下载 Windows x64 便携版 v0.7.5 · 9.71 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.5/RestReminder-0.7.5-Windows-x64.exe)
 
 适用于 64 位 Intel / AMD Windows 电脑。下载后双击 EXE。试用包尚未正式签名，Windows 可能显示未知发布者提示。
 
-### [下载 Apple 芯片 Mac 预览包 v0.7.4 · 13.63 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.4/RestReminder-0.7.4-macOS-arm64.zip)
+### [下载 Apple 芯片 Mac 预览包 v0.7.5 · 13.64 MB](https://github.com/pink-mimi/rest-reminder-releases/releases/download/v0.7.5/RestReminder-0.7.5-macOS-arm64.zip)
 
-适用于 Apple 芯片 Mac。解压后打开 `透口气.app`。预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截首次打开。
+适用于 macOS 14 及以上的 Apple 芯片 Mac。解压后打开 `透口气.app`。预览包使用临时签名，尚未经过 Apple 公证，macOS 可能拦截首次打开。
 
-[v0.7.4 更新说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.4) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
+[v0.7.5 更新说明](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.5) · [使用说明](INSTALL.md) · [校验值](SHA256SUMS.txt) · [反馈问题](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)
 
-**升级前先退出旧版。** 从 Windows 托盘或 Mac 菜单栏选择「退出透口气」，再打开新版。便签、最近删除和图片会迁移到新位置，旧版无法读取迁移后的内容。
+**升级前先退出旧版。** 右键点托盘或菜单栏图标，选择「退出透口气」，再打开新版。同一台电脑、同一账户从 v0.7.4 原生便携版升级，设置、工休记录、便签和图片都会保留。[其他版本的升级和备份说明](INSTALL.md#升级与卸载)
 
 ![计时主页显示正在专注的第 3 项待办、今日记录和正在打字的趴趴豆](assets/dashboard-v0.7.4.png)
 
@@ -73,7 +73,7 @@
 
 1. Windows 双击下载的 EXE，Mac 解压 ZIP 后打开 `透口气.app`。
 2. 点「开始提醒」开始第一轮工作。开机启动和启动时自动计时可以分别设置。
-3. 关闭主窗口后，软件继续在后台运行。单击系统托盘或菜单栏图标打开快捷面板，双击打开主窗口。点面板左上角的「透口气」也能返回主窗口。
+3. 关闭主窗口后，软件继续在后台运行。鼠标停在托盘或菜单栏图标上约 0.4 秒，快捷面板会淡入。移入面板可暂停、开始休息或打开便签。单击图标直接回到主窗口，右键打开菜单。
 
 ## 试用说明
 

@@ -1,14 +1,14 @@
 # 透口气下载与使用
 
-Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.4 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.4) 下载。
+Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.5 发布页](https://github.com/pink-mimi/rest-reminder-releases/releases/tag/v0.7.5) 下载。
 
-**从旧版升级时，请先在系统托盘或菜单栏选择「退出透口气」。** 首次打开 v0.7.4 时，程序会把原生版的便签、最近删除和图片迁移到新位置。请确认待办和附件完整后再继续使用。旧版无法读取迁移后的内容，来回切换版本可能产生两份不同的便签。
+**升级前，右键点 Windows 托盘或 Mac 菜单栏的图标，选择「退出透口气」。** 只关闭主窗口，软件仍在后台运行。
 
 ## Windows x64 便携版
 
 使用 64 位 Intel / AMD 处理器的 Windows 电脑可以运行此版本。
 
-1. 下载 `RestReminder-0.7.4-Windows-x64.exe`。
+1. 下载 `RestReminder-0.7.5-Windows-x64.exe`。
 2. 双击 EXE，点击「开始提醒」。
 
 首次启动会在 `%LOCALAPPDATA%\RestReminder\runtime` 写入运行文件。同一构建后续启动会复用这份缓存。
@@ -19,7 +19,7 @@ Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.4 发布页](
 
 ## Apple 芯片 Mac 预览版
 
-1. 在 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.4-macOS-arm64.zip`。
+1. 在运行 macOS 14 或更高版本的 Apple 芯片 Mac 下载并解压 `RestReminder-0.7.5-macOS-arm64.zip`。
 2. 打开解压后的 `透口气.app`，点击「开始提醒」。
 3. 从顶部菜单栏进入快捷功能，或在应用菜单选择「设置」。
 
@@ -35,9 +35,10 @@ Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.4 发布页](
 
 ## 关闭窗口与退出
 
-关闭设置窗口后，软件继续在后台运行。Windows 托盘图标可能位于任务栏的隐藏图标区域。Mac 的快捷入口在顶部菜单栏。
+关闭主窗口后，软件继续在后台运行。Windows 托盘图标可能位于任务栏的隐藏图标区域。Mac 的快捷入口在顶部菜单栏。
 
-- 单击图标打开快捷面板，双击直接打开主窗口。
+- 把鼠标停在图标上约 0.4 秒，面板就会展开。可移入面板操作，离开后自动收起。「减少动态效果」会关闭淡入淡出。
+- 单击图标可直接打开主窗口。
 - 已经打开面板时，点击左上角的图标或「透口气」就能回到主窗口。
 - 右键单击图标可以打开菜单，选择「退出透口气」即可完全退出。
 
@@ -105,7 +106,15 @@ Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.4 发布页](
 
 ## 升级与卸载
 
-升级前先退出旧版，再按对应平台的步骤打开新版。旧 Electron 版和原生版分别保存设置和工作记录，首次切换到原生版时请按需要调整设置。遇到异常可提交[问题反馈](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)。
+**已有数据会保留吗？** 在同一台电脑、同一系统账户下，原生便携版从 v0.7.4 升到 v0.7.5 会继续读取本机的设置、工休记录、便签和图片。工休明细仍保留近 7 天，最近删除的便签仍保留 30 天。升级不会重置保留期限。
+
+1. 如果 Windows 旧版开了「开机启动」，且新版 EXE 会换目录或文件名，建议先关掉旧版的开关。
+2. 从托盘或菜单栏退出旧版。把新版放在准备长期使用的位置，再打开它。
+3. 在「设置 → 关于透口气」确认版本，查看「记录」和「桌面便签」。如果之前开启了「开机启动」，请在新版重新开启，以免下次登录又打开旧文件。
+
+从 v0.7.3 或更早的原生版本升级，首次使用时可能迁移便签、最近删除和附件。确认内容完整前请保留备份，避免交替使用新旧版本。
+
+Windows 原生便携版的数据在 `%APPDATA%\com.restreminder.native`。备份前请完全退出，保存整个数据目录，连同所有图片附件。换电脑或系统账户只复制 EXE 不会带走数据。Microsoft Store 版、旧 Electron 版与原生便携版使用独立的数据目录。遇到异常可提交[问题反馈](https://github.com/pink-mimi/rest-reminder-releases/issues/new/choose)。
 
 当前没有应用内自动更新，可从[版本列表](https://github.com/pink-mimi/rest-reminder-releases/releases)查看新版。
 
@@ -113,14 +122,14 @@ Windows x64 便携版和 Apple 芯片 Mac 预览版均可在 [v0.7.4 发布页](
 
 ## 校验文件
 
-各下载包的校验值位于 [SHA256SUMS.txt](https://github.com/pink-mimi/rest-reminder-releases/blob/v0.7.4/SHA256SUMS.txt)，也随 Release 附件提供。
+各下载包的校验值位于 [SHA256SUMS.txt](https://github.com/pink-mimi/rest-reminder-releases/blob/v0.7.5/SHA256SUMS.txt)，也随 Release 附件提供。
 
 在 Windows 下载目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -LiteralPath '.\RestReminder-0.7.4-Windows-x64.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\RestReminder-0.7.5-Windows-x64.exe' -Algorithm SHA256
 ```
 
-在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.4-macOS-arm64.zip`。
+在 macOS 终端中，可以运行 `shasum -a 256 RestReminder-0.7.5-macOS-arm64.zip`。
 
 将输出的 Hash 与校验文件中的同名条目比较，确认文件内容一致。
